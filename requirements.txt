@@ -1,0 +1,9 @@
+# Pinned to the versions that reproduce the paper's numbers exactly (see README, "Quick start").
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn==1.6.1
+matplotlib>=3.8
+econml==0.17.0       # only needed by src/04_learner_sensitivity.py (honest causal forest)
+seaborn>=0.13        # only needed by legacy/causal_analysis_full_reconstructed.py
+statsmodels>=0.14       # only needed by src/07_additional_robustness.py (logistic average marginal effects)
